@@ -11,6 +11,9 @@ A fan patch for **Shiren the Wanderer** (Wii, US, RFSE) that brings over what th
 - **Fast Mode** (Options > Dungeons, replaces "Pick-up Animation"): faster messages, faster kills,
   hold a direction to skip the level-up pose. Off plays exactly like the original.
 - English floor banners for the new dungeons, in the Wii's own banner font
+- Riivolution keeps your save separate from the unpatched game
+
+**Status:** v1.0, tested on a real Wii through Riivolution and in Dolphin.
 
 The full details and install notes are in [docs/release-readme.txt](docs/release-readme.txt).
 
