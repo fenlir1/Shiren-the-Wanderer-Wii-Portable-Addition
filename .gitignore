@@ -1,0 +1,21 @@
+# Game data never goes in this repo: ISOs, extracted discs, unpacked files, build output.
+input/
+work/
+out/
+*.iso
+*.wbfs
+*.rvz
+*.cso
+*.cpk
+*.dat
+*.dol
+*.fsb
+*.gim
+*.tex
+*.bin
+*.BIN
+*.xdelta
+*.7z
+*.zip
+__pycache__/
+*.pyc
